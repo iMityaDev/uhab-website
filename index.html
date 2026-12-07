@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="SnAHCA7nv3FZlltWG1z8nhD4qYnZWj74WqsY5CRv9wk">
-  <meta name="description" content="uHab — локальна програма для стрімерів. Створюй стрім-сесії та стеж за чатами й подіями Twitch, YouTube і TikTok LIVE.">
+  <meta name="description" content="uHab — Windows-застосунок для стрімерів із вбудованим TikTok LIVE, автоматизацією подій і віджетами для ефіру.">
   <meta name="theme-color" content="#f6f6f0">
   <title>uHab — панель керування стрімом</title>
-  <link rel="icon" href="/images/favicon.ico">
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="/images/uhab-logo.png">
+  <link rel="apple-touch-icon" href="/images/uhab-logo.png">
   <link rel="manifest" href="/images/site.webmanifest">
   <link rel="stylesheet" href="/css/home.css">
 </head>
@@ -16,22 +16,21 @@
   <a class="skip" href="#main">До основного вмісту</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="wordmark" href="/" aria-label="uHab — головна"><span class="mark" aria-hidden="true">u</span>uHab</a>
+      <a class="wordmark" href="/" aria-label="uHab — головна"><img class="brand-logo" src="/images/uhab-logo.png" width="54" height="54" alt="uHab LIVE"></a>
       <nav class="primary-nav" aria-label="Головна навігація">
         <a href="#overview">Інтерфейс</a>
         <a href="#features">Можливості</a>
-        <a href="#setup">Як працює</a>
       </nav>
       <a class="button button-outline" href="https://t.me/uhab_ua">Новини uHab</a>
     </div>
   </header>
   <main id="main">
     <section class="shell hero" aria-labelledby="hero-title">
-      <p class="eyebrow"><span aria-hidden="true"></span> Локальна програма для стрімерів</p>
+      <p class="eyebrow"><span aria-hidden="true"></span> Windows-застосунок для стрімерів</p>
       <div class="hero-copy">
         <h1 id="hero-title">Увесь ефір<br>перед очима.</h1>
         <div class="hero-side">
-          <p>uHab збирає чати й події Twitch, YouTube і TikTok LIVE в одній панелі. Створюй стрім-сесії та переглядай їхню історію на своєму комп’ютері.</p>
+          <p>Стеж за чатом і подіями TikTok LIVE, автоматизуй реакції на дії глядачів і додавай віджети до ефіру. uHab працює на Windows і зберігає історію сесій локально.</p>
           <a class="button button-primary" href="#overview">Подивитися інтерфейс</a>
         </div>
       </div>
@@ -39,32 +38,23 @@
 
     <figure class="shell overview" id="overview">
       <div class="image-stage">
-        <a href="/images/uhab-app.png" class="screen-link" aria-label="Відкрити повнорозмірний скриншот uHab">
-          <img src="/images/uhab-app.png" alt="Панель uHab з активною стрім-сесією ETS2, чатом кількох платформ і стрічкою подій" width="1440" height="900" fetchpriority="high">
+        <a href="/images/uhab-desktop.png" class="screen-link" aria-label="Відкрити повнорозмірний скриншот uHab">
+          <img src="/images/uhab-desktop.png" alt="Інтерфейс Windows-версії uHab зі стрім-сесією ETS2, чатом TikTok LIVE і стрічкою подій" width="1440" height="900" fetchpriority="high">
         </a>
       </div>
-      <figcaption><span>Панель uHab · стрім-сесія</span><a href="/images/uhab-app.png">Відкрити скриншот</a><span>Демонстраційні дані</span></figcaption>
+      <figcaption><span>Windows-версія uHab · стрім-сесія</span><a href="/images/uhab-desktop.png">Відкрити скриншот</a><span>Демонстраційні дані</span></figcaption>
     </figure>
 
     <section class="shell features" id="features" aria-labelledby="features-title">
       <div class="section-head">
-        <h2 id="features-title">Чати, події<br>та історія стрімів.</h2>
-        <p>Одна сесія відповідає одному ефіру. Обирай платформи, стеж за подіями наживо й повертайся до історії після завершення.</p>
+        <h2 id="features-title">Від події в чаті<br>до дії в ефірі.</h2>
+        <p>Читай повідомлення під час стріму, налаштовуй реакції на подарунки й зберігай події в історії ефіру.</p>
       </div>
       <div class="feature-grid">
-        <article><h3>Стрім-сесії</h3><p>Створюй і завершуй сесії в панелі. Попередні ефіри можна знайти за назвою чи платформою.</p></article>
-        <article><h3>Чат і події</h3><p>Читай Twitch і YouTube, переглядай доступні події ефіру й підключай TikTok LIVE через окремий плагін.</p></article>
-        <article><h3>Дані під рукою</h3><p>Історія сесій і налаштування зберігаються на комп’ютері, де працює uHab. Панель відкривається у браузері.</p></article>
+        <article><h3>Вбудований TikTok LIVE</h3><p>Підключай публічний ефір за @username і переглядай чат, подарунки, лайки та підписки у стрім-сесії.</p></article>
+        <article><h3>Автоматизація</h3><p>З’єднуй події та дії у редакторі сценаріїв. Наприклад, подарунок глядача може ввімкнути звук або запустити дію в грі з налаштованою інтеграцією.</p></article>
+        <article><h3>Віджети для ефіру</h3><p>Додавай чат, сповіщення та інші віджети до OBS або TikTok LIVE Studio як браузерні джерела.</p></article>
       </div>
-    </section>
-
-    <section class="shell setup" id="setup" aria-labelledby="setup-title">
-      <div class="setup-title"><p class="platform-note">Windows · локальна панель</p><h2 id="setup-title">Від запуску<br>до першого ефіру.</h2></div>
-      <ol class="steps">
-        <li><div><h3>Відкрий uHab</h3><p>Запусти <code>uHabServer.exe</code> і відкрий локальну панель у браузері.</p></div></li>
-        <li><div><h3>Підключи канали</h3><p>У налаштуваннях вибери потрібні інтеграції. Для TikTok LIVE налаштуй окремий плагін.</p></div></li>
-        <li><div><h3>Створи сесію</h3><p>Назви ефір, обери платформи й відкрий стрічку подій.</p></div></li>
-      </ol>
     </section>
 
     <section class="shell community" aria-labelledby="community-title">
@@ -79,7 +69,7 @@
   </main>
   <footer class="site-footer">
     <div class="shell footer-inner">
-      <a class="wordmark" href="/" aria-label="uHab — головна"><span class="mark" aria-hidden="true">u</span>uHab</a>
+      <a class="wordmark" href="/" aria-label="uHab — головна"><img class="brand-logo" src="/images/uhab-logo.png" width="54" height="54" alt="uHab LIVE"></a>
       <nav aria-label="Документи й контакт">
         <a href="/terms/">Умови використання</a>
         <a href="/privacy/">Політика конфіденційності</a>
