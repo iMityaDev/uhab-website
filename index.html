@@ -1,238 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
 <head>
-<meta charset="UTF-8">
-<meta name="google-site-verification" content="SnAHCA7nv3FZlltWG1z8nhD4qYnZWj74WqsY5CRv9wk">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>uHab — Coming Soon</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css">
-<link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
-<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-<link rel="shortcut icon" href="images/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
-<meta name="apple-mobile-web-app-title" content="Uhab" />
-<link rel="manifest" href="images/site.webmanifest" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="SnAHCA7nv3FZlltWG1z8nhD4qYnZWj74WqsY5CRv9wk">
+  <meta name="description" content="uHab — локальна програма для стрімерів. Створюй стрім-сесії та збирай чати й події Twitch, YouTube і TikTok LIVE в одній панелі.">
+  <meta name="theme-color" content="#10111a">
+  <title>uHab — панель керування стрімом</title>
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="manifest" href="/images/site.webmanifest">
+  <link rel="stylesheet" href="/css/home.css">
+  <script type="module" src="/home.js"></script>
 </head>
 <body>
-<div class="gridbg"></div>
-<div class="blob b1"></div>
-<div class="blob b2"></div>
-
-<header>
-  <div class="hdr">
-    <div class="logo">uHab</div>
-    <div class="pill"><span class="dot"></span>В РОЗРОБЦІ</div>
-    <a href="https://t.me/uhab_ua" target="_blank" class="hlink">TELEGRAM →</a>
-  </div>
-</header>
-
-<main>
-  <!-- HERO -->
-  <div class="hero">
-    <div class="htags">
-      <div class="htag">// COMING SOON</div>
-      <span style="font-family:'JetBrains Mono',monospace;font-size:10px;color:rgba(255,255,255,0.2)">—</span>
-      <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:2px;color:var(--accent)">СКОРО РЕЛІЗ</span>
+  <a class="skip" href="#main">До основного вмісту</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="uHab — головна"><span class="brand-icon" aria-hidden="true">u</span>uHab</a>
+      <nav class="primary-nav" aria-label="Головна навігація">
+        <a href="#features">Можливості</a>
+        <a href="#setup">Як це працює</a>
+      </nav>
+      <a class="button button-small button-muted" href="https://t.me/uhab_ua">Новини в Telegram</a>
     </div>
-    <h1 class="h1"><span class="h1w">UKRAINE</span><br><span class="h1c">SOFT</span></h1>
-    <p class="hsub">uHab знаходиться в активній розробці. Я розробляю найкращий інструмент для стрімерів. <br>Кастомні віджети, ігрові інтеграції, мультичат та ін.</p>
-  </div>
+  </header>
 
-  <!-- COUNTDOWN -->
-  <div class="mb">
-    <div class="lbl">ОЧІКУВАНИЙ РЕЛІЗ СОФТУ</div>
-    <div class="cdgrid">
-      <div class="cdcell"><span class="cdnum" id="cd-d">00</span><span class="cdlbl">Днів</span></div>
-      <div class="cdcell"><span class="cdnum" id="cd-h">00</span><span class="cdlbl">Годин</span></div>
-      <div class="cdcell"><span class="cdnum" id="cd-m">00</span><span class="cdlbl">Хвилин</span></div>
-      <div class="cdcell"><span class="cdnum" id="cd-s">00</span><span class="cdlbl">Секунд</span></div>
-    </div>
-  </div>
-
-  <!-- PROGRESS -->
-  <div class="mb">
-    <div class="pcard">
-      <div class="ptop">
-        <div>
-          <div class="lbl">ПРОГРЕС РОЗРОБКИ</div>
-          <div style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px;color:rgba(255,255,255,0.9)">BETA BUILD — 80% ЗАВЕРШЕНО</div>
-        </div>
-        <div class="ppct">80  %</div>
-      </div>
-      <div class="ptrack"><div class="pfill"></div></div>
-      <div class="pdates"><span>СТАРТ — ЛЮТОГО 2026</span><span class="r">БЕТА БІЛД В КВІТНІ — 2026</span></div>
-    </div>
-  </div>
-
-  <!-- NOTIFY + SOCIALS -->
-  <div class="nsgrid mb">
-    <div class="card">
-      <div class="lbl">СПОВІЩЕННЯ</div>
-      <h3 style="font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:2px;margin-bottom:10px">ДІЗНАЙСЯ ПЕРШИМ</h3>
-      <p style="font-size:13px;color:rgba(255,255,255,0.45);line-height:1.7;margin-bottom:20px">Залиш email — надішлемо повідомлення коли uHab вийде у реліз. Без спаму.</p>
-      <div class="erow" id="emailForm">
-        <input class="einp" type="email" placeholder="твій@email.com" id="emailInput">
-        <button class="btnp" onclick="handleSub()">ПІДПИСАТИСЬ</button>
-      </div>
-      <div class="eok" id="emailOk">✓ ПІДПИСКУ ОФОРМЛЕНО — ЧЕКАЙ НА ЛИСТ</div>
-    </div>
-    <div class="soclist">
-      <a href="https://www.youtube.com/@MityaHub" target="_blank" class="socbtn syt">
-        <div class="socl"><span class="socico">▶</span><div><div class="socname">YOUTUBE</div><div class="socsub">Девлог та огляди</div></div></div>
-        <span class="socarr" style="color:rgba(255,80,80,0.6)">→</span>
-      </a>
-      <a href="https://t.me/uhab_ua" target="_blank" class="socbtn stg">
-        <div class="socl"><span class="socico">📢</span><div><div class="socname">TELEGRAM CHANNEL</div><div class="socsub">Новини розробки</div></div></div>
-        <span class="socarr" style="color:rgba(41,182,246,0.6)">→</span>
-      </a>
-      <a href="https://t.me/+-fL_BHAeZhw5MDFi" target="_blank" class="socbtn stg">
-        <div class="socl"><span class="socico">💬</span><div><div class="socname">TELEGRAM CHAT</div><div class="socsub">Спільнота та підтримка</div></div></div>
-        <span class="socarr" style="color:rgba(41,182,246,0.6)">→</span>
-      </a>
-      <a href="https://www.tiktok.com/@mityahub" target="_blank" class="socbtn stt">
-        <div class="socl"><span class="socico">♪</span><div><div class="socname">MityPlay</div><div class="socsub">TikTok · Короткі кліпи</div></div></div>
-        <span class="socarr" style="color:rgba(255,255,255,0.3)">→</span>
-      </a>
-    </div>
-  </div>
-
-  <!-- ROADMAP -->
-  <div class="mb">
-    <div class="lbl">// ROADMAP</div>
-    <h2 class="stitle" style="margin-bottom:20px">ЩО БУДУЄМО</h2>
-
-    <div class="rmr1">
-      <div class="card">
-        <div class="badge bo">⚡ В РОЗРОБЦІ</div>
-        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:2px;margin-bottom:8px">ЯДРО ПРОГРАМИ</h3>
-        <p style="font-size:13px;color:rgba(255,255,255,0.45);line-height:1.7">Основний рушій, підключення до OBS WebSocket, система плагінів та менеджер тем.</p>
-        <div style="display:flex;gap:6px;margin-top:14px;flex-wrap:wrap">
-          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--green);background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.2);padding:3px 8px">OBS WebSocket</span>
-          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--green);background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.2);padding:3px 8px">Plugin API</span>
-          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--green);background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.2);padding:3px 8px">Theme Engine</span>
-          
-        </div>
-              <div class="pbwrap"><div class="pbtrack"><div class="pbo" style="width:80%"></div></div></div>
-        <div class="pblbl" style="color:rgba(255,165,0,0.7)">80% — IN PROGRESS</div>
-      </div>
-      <div class="card">
-        <div class="badge bb">📋 ЗАПЛАНОВАНО</div>
-        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:2px;margin-bottom:8px">СИСТЕМА ВІДЖЕТІВ</h3>
-        <p style="font-size:13px;color:rgba(255,255,255,0.45);line-height:1.7">HTML/CSS шаблони, живий превью та бібліотека пресетів.</p>
-        <div class="wigrid">
-          <div class="wi"><div class="wiico">🎉</div><div class="wilbl">ALERTS</div></div>
-          <div class="wi"><div class="wiico">💬</div><div class="wilbl">CHAT</div></div>
-          <div class="wi"><div class="wiico">🎯</div><div class="wilbl">GOALS</div></div>
-          <div class="wi"><div class="wiico">⏱</div><div class="wilbl">TIMERS</div></div>
+  <main id="main">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Локальна програма для стрімерів</p>
+        <h1 id="hero-title">Твій стрім.<br><span>Одна панель.</span></h1>
+        <p class="intro">Створюй стрім-сесії та збирай чати й події з Twitch, YouTube і TikTok LIVE в uHab. Панель відкривається в браузері, а дані сесій зберігаються на твоєму комп’ютері.</p>
+        <div class="hero-actions">
+          <a class="button" href="#demo">Переглянути демо</a>
+          <a class="text-link" href="#setup">Як запустити uHab</a>
         </div>
       </div>
-    </div>
 
-    <div class="rmr2">
-      <div class="card">
-        <div class="badge bb">📋 ЗАПЛАНОВАНО</div>
-        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px;margin-bottom:8px">ДОНАТ ІНТЕГРАЦІЇ</h3>
-        <p style="font-size:12px;color:rgba(255,255,255,0.45);line-height:1.6">Donatik.ua, Donatello.to, Monobank та ін.</p>
-        <!-- <div class="pbwrap"><div class="pbtrack"><div class="pbo" style="width:75%"></div></div></div> -->
-        <!-- <div class="pblbl" style="color:rgba(255,165,0,0.7)">75% — TESTING</div> -->
+      <div class="demo" id="demo" aria-label="Демонстрація панелі uHab">
+        <div class="demo-bar"><span class="window-controls" aria-hidden="true"><i></i><i></i><i></i></span><strong>uHab / Стрім-сесія</strong><span class="demo-label">Демо</span></div>
+        <div class="demo-content">
+          <div class="session"><div><span class="demo-kicker">СТРІМ-СЕСІЯ</span><h2>Вечірній ефір</h2></div><span class="live"><span class="dot" aria-hidden="true"></span> У процесі</span></div>
+          <div class="filters" aria-label="Фільтрувати приклад за платформою">
+            <button type="button" data-platform="all" aria-pressed="true">Усі</button>
+            <button type="button" data-platform="twitch" aria-pressed="false">Twitch</button>
+            <button type="button" data-platform="youtube" aria-pressed="false">YouTube</button>
+            <button type="button" data-platform="tiktok" aria-pressed="false">TikTok</button>
+          </div>
+          <div class="event-list" role="region" aria-label="Події демонстраційної сесії" aria-live="polite">
+            <article class="event" data-event="twitch"><span class="platform twitch" aria-hidden="true">Tw</span><div><strong>road_ua</strong><p>Привіт! Куди сьогодні їдемо?</p></div><time>20:41</time></article>
+            <article class="event" data-event="youtube"><span class="platform youtube" aria-hidden="true">YT</span><div><strong>skyline</strong><p>Звук і картинка чудові!</p></div><time>20:42</time></article>
+            <article class="event" data-event="tiktok"><span class="platform tiktok" aria-hidden="true">Tk</span><div><strong>marta.live</strong><p>Приєдналася до ефіру</p></div><time>20:43</time></article>
+          </div>
+        </div>
       </div>
-      <div class="card">
-        <div class="badge bb">📋 ЗАПЛАНОВАНО</div>
-        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px;margin-bottom:8px">ІГРОВІ ІНТЕГРАЦІЇ</h3>
-        <div style="font-size:16px;margin:10px 0">🎯 ⚔️ 🔫 🦊 ⛏️ +</div>
-        <p style="font-size:12px;color:rgba(255,255,255,0.4);line-height:1.6">Взаємодія з грою на основі подій та тригерів з софту.</p>
+    </section>
 
-        <!-- <div class="pbwrap"><div class="pbtrack"><div class="pbo" style="width:40%"></div></div></div> -->
-        <!-- <div class="pblbl" style="color:rgba(255,165,0,0.7)">40% — IN PROGRESS</div> -->
+    <section class="shell section" id="features" aria-labelledby="features-title">
+      <div class="section-head"><h2 id="features-title">Під час ефіру і після нього</h2><p>Підключи свої канали, створи сесію і працюй із подіями поточного стріму.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-icon" aria-hidden="true">◉</span><h3>Стрім-сесії</h3><p>Створюй сесію для кожного ефіру, вибирай платформи й знаходь попередні сесії за назвою.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">≋</span><h3>Чати й події</h3><p>Переглядай повідомлення Twitch та YouTube, доступні події YouTube й активність TikTok LIVE через окремий плагін.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">⌂</span><h3>Локальне зберігання</h3><p>Історія сесій і налаштування зберігаються на комп’ютері, де запущено uHab.</p></article>
       </div>
-      <div class="card">
-        <div class="badge bb">📋 ЗАПЛАНОВАНО</div>
-        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px;margin-bottom:8px">ВЛАСНИЙ ВЕБ САЙТ</h3>
-        <p style="font-size:12px;color:rgba(255,255,255,0.4);line-height:1.6">Повноцінний веб сайт, я того щоб самостійно збирати донати без донатних інтеграцій, магазин, та ін .</p>
-        <!-- <div class="pbwrap"><div class="pbtrack"><div class="pbi" style="width:10%"></div></div></div> -->
-        <!-- <div class="pblbl" style="color:rgba(150,150,255,0.6)">10% — PLANNING</div> -->
+    </section>
+
+    <section class="shell section" id="setup" aria-labelledby="setup-title">
+      <div class="setup">
+        <div class="setup-heading"><h2 id="setup-title">Як запустити uHab</h2><p>Для Windows · панель у браузері</p></div>
+        <ol class="steps">
+          <li><div><strong>Запусти програму</strong><p>Відкрий <code>uHabServer.exe</code> і перейди до локальної панелі.</p></div></li>
+          <li><div><strong>Підключи канали</strong><p>У налаштуваннях додай потрібні платформи й авторизуйся там, де це потрібно.</p></div></li>
+          <li><div><strong>Створи сесію</strong><p>Назви ефір, обери платформи й переглядай події в панелі під час стріму.</p></div></li>
+        </ol>
       </div>
+    </section>
+
+    <section class="shell community" aria-labelledby="community-title">
+      <div><h2 id="community-title">Стеж за розробкою uHab</h2><p>Оновлення, відео та обговорення зі спільнотою.</p></div>
+      <nav class="socials" aria-label="Канали uHab">
+        <a class="button" href="https://t.me/uhab_ua">Telegram-канал</a>
+        <a href="https://t.me/+-fL_BHAeZhw5MDFi">Чат</a>
+        <a href="https://www.youtube.com/@MityaHub">YouTube</a>
+        <a href="https://www.tiktok.com/@mityahub">TikTok</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="/" aria-label="uHab — головна"><span class="brand-icon" aria-hidden="true">u</span>uHab</a>
+      <nav aria-label="Документи й контакт"><a href="/terms/">Умови використання</a><a href="/privacy/">Політика конфіденційності</a><a href="https://t.me/j_taker">Контакт розробника</a></nav>
     </div>
-
-    <div class="rmr3">
-      <!-- <div class="dlitem"> -->
-        <!-- <div class="dldate">15 ЛИП 2025</div> -->
-        <!-- <div class="dltitle">Запуск Alpha-тестування</div> -->
-        <!-- <div class="dltext">Перша група тестерів отримала доступ до alpha-білду. Зібрано 200+ звітів.</div> -->
-      <!-- </div> -->
-      <!-- <div class="dlitem"> -->
-        <!-- <div class="dldate">02 ЛИП 2025</div> -->
-        <!-- <div class="dltitle">Система віджетів завершена</div> -->
-        <!-- <div class="dltext">Повністю переписаний редактор. Drag-and-drop, реальний час, HTML-шаблони.</div> -->
-      <!-- </div> -->
-      <div class="dlitem">
-        <div class="dldate">2 СІЧНЯ 2026</div>
-        <div class="dltitle">СТАРТ РОЗРОБКИ</div>
-        <div class="dltext">Дата старту розробки софту для українських стрімерів.</div>
-      </div>
-    </div>
-  </div>
-
-</main>
-
-<footer>
-  <div class="footi">
-    <div>
-      <div class="logo" style="font-size:22px;margin-bottom:4px">uHab</div>
-      <div class="fcopy">© 2026 · Роблю тільки для стрімерів України</div>
-    </div>
-    <div class="fcopy"><a href="https://t.me/j_taker" target="_blank" style="text-decoration: none; color:#ffffffb0">Телеграм розробника</a><br><span style="color:rgba(255,255,255,0.1)">Windows 10/11 · OBS 29+</span></div>
-    <nav class="legal-links" aria-label="Правові документи">
-      <a href="/terms/">Умови використання</a>
-      <a href="/privacy/">Політика конфіденційності</a>
-    </nav>
-    <!-- <div class="fstat"> -->
-      <!-- <div class="fcopy" style="letter-spacing:2px">СТАТУС СЕРВІСІВ</div> -->
-      <!-- <div class="srow"> -->
-        <!-- <div class="si"><div class="sd" style="background:var(--green)"></div>API</div> -->
-        <!-- <div class="si"><div class="sd" style="background:var(--green)"></div>CDN</div> -->
-        <!-- <div class="si"><div class="sd" style="background:#FFA500"></div>BUILD</div> -->
-      <!-- </div> -->
-    <!-- </div> -->
-  </div>
-</footer>
-
-<script>
-const target = new Date('2026-09-01T00:12:00');
-function tick() {
-  const diff = target - new Date();
-  if (diff <= 0) return;
-  const d = Math.floor(diff / 86400000);
-  const h = Math.floor((diff % 86400000) / 3600000);
-  const m = Math.floor((diff % 3600000) / 60000);
-  const s = Math.floor((diff % 60000) / 1000);
-  document.getElementById('cd-d').textContent = String(d).padStart(2,'0');
-  document.getElementById('cd-h').textContent = String(h).padStart(2,'0');
-  document.getElementById('cd-m').textContent = String(m).padStart(2,'0');
-  document.getElementById('cd-s').textContent = String(s).padStart(2,'0');
-}
-tick();
-setInterval(tick, 1000);
-
-function handleSub() {
-  const inp = document.getElementById('emailInput');
-  if (!inp.value.trim() || !inp.value.includes('@')) {
-    inp.style.borderColor = 'rgba(255,80,80,0.6)';
-    setTimeout(() => { inp.style.borderColor = ''; }, 1500);
-    return;
-  }
-  document.getElementById('emailForm').style.display = 'none';
-  document.getElementById('emailOk').style.display = 'block';
-}
-document.getElementById('emailInput').addEventListener('keydown', e => {
-  if (e.key === 'Enter') handleSub();
-});
-window.addEventListener('scroll', () => {
-  document.querySelector('header').style.background =
-    window.scrollY > 30 ? 'rgba(8,8,10,0.97)' : 'rgba(8,8,10,0.85)';
-});
-</script>
+  </footer>
 </body>
 </html>
